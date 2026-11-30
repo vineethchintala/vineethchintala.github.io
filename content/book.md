@@ -10,7 +10,7 @@ I taught intro courses on graph theory at IISc in 2024 and 2025. During this tim
 **The best way to support my work is by helping it reach more people. If you like my book, consider sharing the free ebook with a friend or leaving a review on amazon.** 
 
 {{< bookbox title="Graphs, Games, Algorithms" img="/graphs.jpg" alt="Graphs, Games, Algorithms Book Cover" >}}
-[Free eBook](https://drive.google.com/file/d/16zmmdpEycsWnPuE6XYqkX31RJ_lMnC5S/view) &nbsp;•&nbsp; [Amazon (US)](https://www.amazon.com/dp/B0G7Y588JN)
+[Free eBook](https://drive.google.com/file/d/1IGXxy87ZyKFL3rARHL1GB-5-MljRQiVo/view?usp=sharing) &nbsp;•&nbsp; [Amazon (US)](https://www.amazon.com/dp/B0G7Y588JN)
 
 {{< /bookbox >}}
 The book has four parts:
