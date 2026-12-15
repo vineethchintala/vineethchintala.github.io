@@ -42,3 +42,6 @@ How in a single final shot, we feel the full weight of the movie!
 
 #### 11. Cinema Paradiso (1988)
 Takes us back to the beginning, letting us feel the distance the story has travelled.
+
+#### 12. Matchstick Men (2003)
+This is how you keep a genre refreshing. Hidden inside a con game is some unexpected magic, where it is possible to lose everything you have, to get everything you want. 
